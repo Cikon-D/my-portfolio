@@ -1,5 +1,7 @@
 <h1 align="center"> Personal Portfolio </h1>
 
+> **Archived 2024 portfolio experiment.** This build contains placeholder/template content in several sections (example companies, education, awards, stats and blog links) and is not current. For my current work and profile, see **[github.com/Cikon-D](https://github.com/Cikon-D)** and **[Agency OS Studio](https://agency-os-mirror-2026.web.app/studio/)**.
+
 
 
 
@@ -114,5 +116,4 @@ our community aspires to be a respectful place both during online and in-person 
 - After any questions or changes have been resolved, your contribution would be merged in!
 
 #### If you found this repo helpful in anyway, considering giving it a star - it would mean the world to me! 🌟
-
 

@@ -20,11 +20,11 @@ import {
   SiNodedotjs,
 } from "react-icons/si";
 
-// Placeholder image URLs (replace these with actual URLs if available)
+// Archived template assets. The project cards below are historical template examples.
 const tnature = "https://via.placeholder.com/600/24f355";
 const ecommerce_backend = "https://via.placeholder.com/600/92c952";
 const realtime_chat = "https://via.placeholder.com/600/771796";
-const skanderbraham = "https://via.placeholder.com/150";
+const skanderbraham = "https://avatars.githubusercontent.com/u/372850987?v=4";
 
 // Navigation Links
 export const navLinks = [
@@ -35,12 +35,12 @@ export const navLinks = [
 ];
 
 // Call to Action
-export const callToAction = "https://www.linkedin.com/in/skanderbraham/";
+export const callToAction = "https://www.linkedin.com/in/skander-braham";
 
 // About Me
 export const aboutMe = {
   name: "Skander Braham",
-  description: "Full-Stack JavaScript Developer with a strong backend focus and a diverse background in entrepreneurship, logistics, and digital marketing.",
+  description: "Full-stack developer with a backend focus, building AI automation and local-first tools. Based in Ariana, Tunisia; open to remote and international work.",
 };
 
 // Education List
@@ -112,17 +112,17 @@ export const socialMedia = [
   {
     id: "social-1",
     icon: AiFillGithub,
-    link: "https://github.com/CikonD",
+    link: "https://github.com/Cikon-D",
   },
   {
     id: "social-2",
     icon: AiFillLinkedin,
-    link: "https://www.linkedin.com/in/skanderbraham/",
+    link: "https://www.linkedin.com/in/skander-braham",
   },
   {
     id: "social-3",
     icon: AiFillMail,
-    link: "mailto:skander.braham@example.com",
+    link: "mailto:skander.braham1991@gmail.com",
   },
 ];
 
@@ -274,7 +274,7 @@ export const openSourceContributions = [
 ];
 
 // Repository Link
-export const repoLink = "https://github.com/CikonD/portfolio";
+export const repoLink = "https://github.com/Cikon-D/Cikon-D";
 
 // Resume Link
 export const resumeLink = "https://docs.google.com/document/d/1X1FYf3kD9qqVt2koqyvruWsWtkfQQQkJ5UVSmlWUe2s/edit?usp=sharing";
